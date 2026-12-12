@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foto Album</title>
+    <link rel="stylesheet" href="stylesheet.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter&family=Playfair+Display&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="./national-park.png">
+</head>
+<body>
+    
+    <header>
+
+        <img id="headerImg" src="./national-park.png">
+        <h2>Fotogram </h2>
+
+    </header>
+
+    <main>
+
+        <h1>Collection 2026</h1>
+
+        <section id="fotoCollection" >
+
+        </section>
+
+        <section id="popUp">
+            <div class="popUpContainer">
+                <img id="crossButton" onclick="closePopUp()" src="./bilder/cross.png">
+                <img id="dispayImg" >
+
+                <div class="pfeilContainer">
+                    <img onclick="previousImg()" src="./bilder/left-arrow.png" alt="">
+                    <img onclick="nextImg()" src="./bilder/right-arrow.png" alt="">
+                </div>
+            </div>
+
+
+        </section>
+    </main>
+
+    <footer>
+        <h3>By D.S</h3>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
